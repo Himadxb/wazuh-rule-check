@@ -1,0 +1,7 @@
+<group name="home_lab,">
+  <rule id="100510" level="3">
+    <decoded_as>json</decoded_as>
+    <field name="lab_kind">^UnexpectedShutdown$</field>
+    <description>Home SOC lab: review an unexpected shutdown</description>
+  </rule>
+</group>
